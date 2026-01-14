@@ -1,0 +1,7 @@
+[bosh sahifa5.html](https://github.com/user-attachments/files/24604252/bosh.sahifa5.html)
+[cooler.html](https://github.com/user-attachments/files/24604254/cooler.html)
+[cpu.html](https://github.com/user-attachments/files/24604255/cpu.html)
+[gpu.html](https://github.com/user-attachments/files/24604256/gpu.html)
+[motherboard.html](https://github.com/user-attachments/files/24604257/motherboard.html)
+[ram.html](https://github.com/user-attachments/files/24604258/ram.html)
+[ssd.html](https://github.com/user-attachments/files/24604259/ssd.html)
